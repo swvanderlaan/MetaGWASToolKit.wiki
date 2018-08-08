@@ -1,4 +1,4 @@
-# Plotting prior to Meta-Analysis
+## Plotting prior to Meta-Analysis
 
 Both the *un*cleaned and the cleaned reformatted GWAS data will be visualized: **MetaGWASToolKit** will generate various plots automagically:
 - Manhattan-plot
@@ -9,7 +9,7 @@ Both the *un*cleaned and the cleaned reformatted GWAS data will be visualized: *
 - a P-Z-plot showing the correlation between the observed p-values and the one calculated from 'beta' and the 'standard error'.
 - Histograms of the 'effect size', including lines at the ±4 standard deviation, and the 'imputation quality'.
 
-# Plotting after Meta-Analysis
+## Plotting after Meta-Analysis
 
 After the meta-analysis is complete for each chunk, the data is checked, and if deemed okay, it will be concatenated into one file. After concatenation of the data, various plots of each model result for visual inspection (and publication) are made.
 * *QQ-plots*  -- These are both regular including the total number and lambda, as well as stratified by coded allele frequency.
