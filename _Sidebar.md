@@ -1,1 +1,0 @@
-Reformatting and Harmonization
